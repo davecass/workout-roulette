@@ -1,7 +1,7 @@
 /* Workout Roulette service worker: keeps the app working offline.
    The app page is fetched from the network first so updates show up as soon as you are online,
    and the saved copy is used only when you are offline. Bump CACHE whenever you change index.html. */
-var CACHE="workout-roulette-v13";
+var CACHE="workout-roulette-v14";
 var CORE=["./","./index.html","./manifest.webmanifest","./icon-192.png","./icon-512.png"];
 self.addEventListener("install",function(e){
   e.waitUntil(caches.open(CACHE).then(function(c){

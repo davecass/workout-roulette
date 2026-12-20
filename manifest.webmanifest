@@ -1,6 +1,6 @@
 {
   "name": "Workout Roulette",
-  "short_name": "Roulette",
+  "short_name": "Workout Roulette",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
